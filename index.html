@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0A2A1F">
+  <meta name="robots" content="noindex">
+  <title>TeDedico · protótipo para validação</title>
+  <meta name="description" content="Protótipo do TeDedico com dados fictícios: app do trabalhador e gestão da empresa.">
+  <link rel="icon" type="image/png" href="app/favicon.png">
+  <style>
+    @font-face { font-family: 'Newsreader'; src: url('app/assets/node_modules/@expo-google-fonts/newsreader/500Medium/Newsreader_500Medium.df89e83cfd4e37176dda53076a01b3b7.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Newsreader'; src: url('app/assets/node_modules/@expo-google-fonts/newsreader/500Medium_Italic/Newsreader_500Medium_Italic.fb45099c4fb3c395e8f12e181475230c.ttf') format('truetype'); font-weight: 500; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Atkinson'; src: url('app/assets/node_modules/@expo-google-fonts/atkinson-hyperlegible-next/400Regular/AtkinsonHyperlegibleNext_400Regular.86635252a71fd7c43fd5b0c41bdc5d54.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'Atkinson'; src: url('app/assets/node_modules/@expo-google-fonts/atkinson-hyperlegible-next/700Bold/AtkinsonHyperlegibleNext_700Bold.323c4dcf2ec35621a49fc9d33eed9fbd.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+    :root { --verde:#103B2C; --noite:#0A2A1F; --verde2:#1F5240; --acento:#427357; --salvia:#C6D8B4; --nevoa:#F0F5EA;
+            --papel:#F6F4EE; --sup:#FFFFFF; --linha:#E4E2D9; --tinta:#17261F; --tinta2:#46544C; --sv:#E6EFE0; --sv2:#A9C7A9;
+            --supF:#FBF1D9; --supT:#6B4600; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { min-height: 100vh; background: var(--papel); color: var(--tinta); font: 400 17px/1.55 'Atkinson', system-ui, sans-serif; }
+    .capa { position: relative; overflow: hidden; background: var(--noite); color: var(--sv); padding: 72px 24px 56px; }
+    .selo { position: absolute; width: 360px; height: 360px; top: -120px; right: -140px; opacity: .14; }
+    .coluna { max-width: 880px; margin: 0 auto; position: relative; }
+    .marca { display: flex; align-items: center; gap: 12px; font: 500 22px/1 'Newsreader', Georgia, serif; color: var(--papel); }
+    .marca b { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--papel); color: var(--verde); font-weight: 500; font-size: 20px; }
+    h1 { margin: 48px 0 0; font: italic 500 clamp(40px, 7vw, 64px)/1.08 'Newsreader', Georgia, serif; letter-spacing: -.02em; color: var(--papel); max-width: 14ch; }
+    .lide { margin: 16px 0 0; max-width: 40ch; color: var(--sv2); }
+    .aviso { display: inline-flex; align-items: center; gap: 8px; margin-top: 28px; padding: 4px 12px; border-radius: 999px; border: 1px dashed var(--supT); background: var(--supF); color: var(--supT); font-size: 14px; font-weight: 700; }
+    .aviso::before { content: ''; width: 6px; height: 6px; border-radius: 3px; background: var(--supT); }
+    main { padding: 40px 24px 64px; }
+    .portas { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    a.porta { display: flex; flex-direction: column; gap: 8px; min-height: 180px; padding: 24px; border-radius: 24px; text-decoration: none; color: inherit;
+              background: var(--sup); border: 1px solid var(--linha); box-shadow: 0 1px 2px rgba(16,59,44,.06), 0 1px 1px rgba(16,59,44,.04); transition: transform .16s cubic-bezier(.2,.8,.2,1), box-shadow .16s; }
+    a.porta:hover { transform: translateY(-1px); box-shadow: 0 8px 20px -8px rgba(16,59,44,.18); }
+    a.porta:focus-visible { outline: 2px solid var(--verde); outline-offset: 2px; }
+    a.porta.principal { background: var(--verde); border-color: var(--verde); color: var(--sv); }
+    .porta h2 { margin: 0; font: 500 28px/1.15 'Newsreader', Georgia, serif; color: var(--verde); }
+    .principal h2 { color: var(--papel); }
+    .porta p { margin: 0; color: var(--tinta2); font-size: 15px; }
+    .principal p { color: var(--sv2); }
+    .porta span { margin-top: auto; font-weight: 700; color: var(--acento); }
+    .principal span { color: var(--salvia); }
+    footer { max-width: 880px; margin: 0 auto; padding: 0 24px 48px; color: var(--tinta2); font-size: 14px; }
+    @media (prefers-reduced-motion: reduce) { a.porta { transition: none; } }
+  </style>
+</head>
+<body>
+  <header class="capa">
+    <svg class="selo" viewBox="0 0 220 220" aria-hidden="true"><g fill="none" stroke="#C6D8B4" stroke-width="2"><circle cx="110" cy="110" r="108"/><circle cx="110" cy="110" r="77"/><circle cx="110" cy="110" r="47"/></g><circle cx="110" cy="110" r="13" fill="#C6D8B4"/></svg>
+    <div class="coluna">
+      <div class="marca"><b>TD</b> TeDedico</div>
+      <h1>Este espaço é seu.</h1>
+      <p class="lide">Apoio ao trabalhador e gestão de riscos psicossociais. Duas portas: o app de quem trabalha e o painel de quem cuida.</p>
+      <div class="aviso">Dados fictícios, protótipo para validação</div>
+    </div>
+  </header>
+  <main>
+    <div class="coluna portas">
+      <a class="porta principal" href="app/">
+        <h2>App do trabalhador</h2>
+        <p>Pedir apoio, relatar uma condição de trabalho, responder a escuta. Abra no celular e instale na tela inicial.</p>
+        <span>Abrir o app</span>
+      </a>
+      <a class="porta" href="web/">
+        <h2>Gestão da empresa</h2>
+        <p>Painel de SST, fila de sinais, avaliação de riscos, plano de ação e painel da direção. Melhor no computador.</p>
+        <span>Abrir a gestão</span>
+      </a>
+    </div>
+  </main>
+  <footer>Nenhum nome, contato ou número aqui é de pessoa real. Versão 0.1.0 (fac6653).</footer>
+</body>
+</html>

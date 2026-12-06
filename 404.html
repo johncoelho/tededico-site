@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A2A1F">
+  <title>TeDedico</title>
+  <script>
+    (function () {
+      var p = location.pathname;
+      var parte = p.indexOf('/tededico-site/app') === 0 ? 'app' : p.indexOf('/tededico-site/web') === 0 ? 'web' : null;
+      if (!parte) { location.replace('/tededico-site/'); return; }
+      fetch('/tededico-site/' + parte + '/index.html', { cache: 'no-cache' })
+        .then(function (r) { if (!r.ok) throw new Error(); return r.text(); })
+        .then(function (html) { document.open(); document.write(html); document.close(); })
+        .catch(function () { location.replace('/tededico-site/' + parte + '/'); });
+    })();
+  </script>
+</head>
+<body style="margin:0;background:#0A2A1F"></body>
+</html>

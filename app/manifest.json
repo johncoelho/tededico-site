@@ -1,0 +1,18 @@
+{
+  "name": "TeDedico",
+  "short_name": "TeDedico",
+  "description": "Este espaço é seu. Peça apoio ou conte como está o trabalho, no seu tempo.",
+  "lang": "pt-BR",
+  "start_url": "/tededico-site/app/",
+  "scope": "/tededico-site/app/",
+  "id": "/tededico-site/app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0A2A1F",
+  "background_color": "#0A2A1F",
+  "icons": [
+    { "src": "/tededico-site/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/tededico-site/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/tededico-site/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
